@@ -1,0 +1,20 @@
+{
+  "name": "kogi_canvas",
+  "package": "kogi-canvas",
+  "version": "1.0.0",
+  "title": "مكتبة kogi_canvas للغة APL",
+  "description": "مكتبة kogi_canvas للغة APL. كلمات عربية للغة APL تلف حزمة kogi_canvas.",
+  "entry": "kogi_canvas_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "kogi-canvas"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "kogi_canvas"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-kogi_canvas"
+}
