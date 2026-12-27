@@ -3,12 +3,14 @@
   "package": "kogi-canvas",
   "version": "1.0.0",
   "title": "مكتبة kogi_canvas للغة APL",
-  "description": "مكتبة kogi_canvas للغة APL. كلمات عربية للغة APL تلف حزمة kogi_canvas.",
+  "description": "مكتبة kogi_canvas للغة APL. كلمات عربية للغة APL تلف حزمة kogi_canvas. numpy (~14 MB), ipython (~634 KB) is ours, not upstream's: the distribution's own metadata does not declare it and the import names it.",
   "entry": "kogi_canvas_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
   "requires": [
-    "kogi-canvas"
+    "kogi-canvas",
+    "numpy",
+    "ipython"
   ],
   "libraries": [],
   "keywords": [
