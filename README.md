@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة kogi_canvas للغة APL
 
 مكتبة kogi_canvas للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `kogi_canvas`.
